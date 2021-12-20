@@ -1,0 +1,23 @@
+**Aplikacija za ljubitelje mačaka (vlastita tema)**
+
+***
+
+
+**Objašnjenje teme**
+
+Aplikacija za ljubitelje mačaka (Cats lover application) će služiti kao korisna aplikacija za vlasnike mačaka. Kako su za vrijeme pandemije mnogi odlučili nabaviti sebi nekog ljubimca, a to su uglavnom bile mačke, tako sam i ja došla do ideje da razvijem aplikaciju koja bi im pružila mnoge mogućnosti. Uz pomoć ove aplikacije će korisnici moći saznati mnoge informacije o vrsti mačke koju imaju, te će im se olakšati briga o voljenom kućnom ljubimcu.
+
+Neke od mogućnosti koje nudi aplikacija:
+
+* Informacije o vrstama mačaka (slike i ostalo)
+* Preporuke o načinu ishrane ovisno od težine ili godišta
+* Igre koje su dobre za razvoj kućnog ljubimca
+* Mapa svih veterinarskih usluga i pet shop-ova (za početak u Sarajevu)
+* Preporučene stranice za udomljavanje koje su se pokazale kao najbolje
+
+Aplikacija će dobiti još neke mogućnosti u toku samog razvoja, a i u ovisnosti od želja korisnika.
+
+
+
+
+
